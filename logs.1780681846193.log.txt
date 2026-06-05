@@ -1,0 +1,619 @@
+2026-06-05T17:47:24.843338699Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:24.843344897Z [err]      ...<6 lines>...
+2026-06-05T17:47:24.843346349Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:24.843353144Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:24.843355167Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:24.843355555Z [err]          local_mode=local_mode,
+2026-06-05T17:47:24.843358350Z [err]      return ExtBot(
+2026-06-05T17:47:24.843362336Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:24.843365103Z [err]      super().__init__(
+2026-06-05T17:47:24.843366302Z [err]          token=self._token,
+2026-06-05T17:47:24.843369936Z [err]      )
+2026-06-05T17:47:24.843372982Z [err]      ...<9 lines>...
+2026-06-05T17:47:24.843374320Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:24.843377213Z [err]      ^
+2026-06-05T17:47:24.843380486Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:24.843384055Z [err]          token=token,
+2026-06-05T17:47:24.843386116Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:24.843387000Z [err]      )
+2026-06-05T17:47:24.843390539Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:24.843427845Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:24.843432769Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:24.843437357Z [err]      main()
+2026-06-05T17:47:24.843442137Z [err]      ~~~~^^
+2026-06-05T17:47:24.843446571Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:24.843450608Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:24.843454722Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:24.844533113Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:24.844617103Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:25.164687176Z [inf]  Starting Container
+2026-06-05T17:47:26.016806636Z [err]      super().__init__(
+2026-06-05T17:47:26.016813054Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:26.016816988Z [err]          token=token,
+2026-06-05T17:47:26.016820960Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:26.016826378Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:26.016826438Z [err]      ...<6 lines>...
+2026-06-05T17:47:26.016832837Z [err]          local_mode=local_mode,
+2026-06-05T17:47:26.016833914Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:26.016838139Z [err]      main()
+2026-06-05T17:47:26.016842468Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:26.016844791Z [err]      ~~~~^^
+2026-06-05T17:47:26.016848989Z [err]      )
+2026-06-05T17:47:26.016850663Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:26.016854304Z [err]      ^
+2026-06-05T17:47:26.016855888Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:26.016859768Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:26.016861395Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:26.016864573Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:26.016867794Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:26.016870703Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:26.016873565Z [err]      return ExtBot(
+2026-06-05T17:47:26.016876545Z [err]          token=self._token,
+2026-06-05T17:47:26.016879531Z [err]      ...<9 lines>...
+2026-06-05T17:47:26.016882353Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:26.016885612Z [err]      )
+2026-06-05T17:47:26.016888799Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:26.018396997Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:26.018401077Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:27.370648601Z [err]      )
+2026-06-05T17:47:27.370655487Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:27.370659892Z [err]      super().__init__(
+2026-06-05T17:47:27.370661773Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:27.370665547Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:27.370667220Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:27.370671506Z [err]          token=token,
+2026-06-05T17:47:27.370672902Z [err]      main()
+2026-06-05T17:47:27.370677238Z [err]      ~~~~^^
+2026-06-05T17:47:27.370678472Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:27.370681481Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:27.370684837Z [err]      ...<6 lines>...
+2026-06-05T17:47:27.370687597Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:27.370690280Z [err]          local_mode=local_mode,
+2026-06-05T17:47:27.370693008Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:27.370696769Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:27.370698138Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:27.370702501Z [err]      )
+2026-06-05T17:47:27.370704241Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:27.370708506Z [err]      ^
+2026-06-05T17:47:27.370710237Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:27.370714358Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:27.370715121Z [err]      return ExtBot(
+2026-06-05T17:47:27.370718208Z [err]          token=self._token,
+2026-06-05T17:47:27.370720767Z [err]      ...<9 lines>...
+2026-06-05T17:47:27.370723413Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:27.371523768Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:27.371528371Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:28.852792755Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:28.852799794Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:28.852808847Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:28.852809211Z [err]      ...<6 lines>...
+2026-06-05T17:47:28.852809918Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:28.852815461Z [err]          local_mode=local_mode,
+2026-06-05T17:47:28.852820632Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:28.852821087Z [err]          token=token,
+2026-06-05T17:47:28.852823294Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:28.852826583Z [err]      ...<9 lines>...
+2026-06-05T17:47:28.852828210Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:28.852829578Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:28.852833981Z [err]      )
+2026-06-05T17:47:28.852837012Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:28.852837134Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:28.852841686Z [err]      ^
+2026-06-05T17:47:28.852844309Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:28.852849218Z [err]      return ExtBot(
+2026-06-05T17:47:28.852850547Z [err]      )
+2026-06-05T17:47:28.852853956Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:28.852855978Z [err]          token=self._token,
+2026-06-05T17:47:28.852859395Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:28.852861172Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:28.852865067Z [err]      super().__init__(
+2026-06-05T17:47:28.852866585Z [err]      main()
+2026-06-05T17:47:28.852870501Z [err]      ~~~~^^
+2026-06-05T17:47:28.853462467Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:28.853466146Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:30.015359352Z [err]          token=token,
+2026-06-05T17:47:30.015364997Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:30.015368389Z [err]      ...<6 lines>...
+2026-06-05T17:47:30.015371770Z [err]          local_mode=local_mode,
+2026-06-05T17:47:30.015375285Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:30.015379021Z [err]      )
+2026-06-05T17:47:30.015382686Z [err]      ^
+2026-06-05T17:47:30.015385830Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:30.015396740Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:30.015403330Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:30.015407159Z [err]      main()
+2026-06-05T17:47:30.015411360Z [err]      ~~~~^^
+2026-06-05T17:47:30.015414902Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:30.015418621Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:30.015421761Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:30.015425556Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:30.015428990Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:30.015432344Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:30.015436324Z [err]      return ExtBot(
+2026-06-05T17:47:30.015439831Z [err]          token=self._token,
+2026-06-05T17:47:30.015443851Z [err]      ...<9 lines>...
+2026-06-05T17:47:30.015447058Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:30.015450316Z [err]      )
+2026-06-05T17:47:30.015453856Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:30.015457369Z [err]      super().__init__(
+2026-06-05T17:47:30.015462285Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:30.016536102Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:30.016540178Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:31.397520663Z [err]          local_mode=local_mode,
+2026-06-05T17:47:31.397527076Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:31.397532618Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:31.397532649Z [err]      )
+2026-06-05T17:47:31.397537084Z [err]      ^
+2026-06-05T17:47:31.397539123Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:31.397544193Z [err]      main()
+2026-06-05T17:47:31.397544295Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:31.397548102Z [err]      ~~~~^^
+2026-06-05T17:47:31.397551436Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:31.397554458Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:31.397557279Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:31.397560156Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:31.397564091Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:31.397567258Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:31.397570894Z [err]      return ExtBot(
+2026-06-05T17:47:31.397573987Z [err]          token=self._token,
+2026-06-05T17:47:31.397576751Z [err]      ...<9 lines>...
+2026-06-05T17:47:31.397579369Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:31.397582059Z [err]      )
+2026-06-05T17:47:31.397585436Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:31.397588149Z [err]      super().__init__(
+2026-06-05T17:47:31.397591194Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:31.397594245Z [err]          token=token,
+2026-06-05T17:47:31.397596748Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:31.397600175Z [err]      ...<6 lines>...
+2026-06-05T17:47:31.398767601Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:31.398772442Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:32.869906815Z [err]      ^
+2026-06-05T17:47:32.869913355Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:32.869926303Z [err]      ...<9 lines>...
+2026-06-05T17:47:32.869929687Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:32.869932240Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:32.869932310Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:32.869940240Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:32.869941578Z [err]      )
+2026-06-05T17:47:32.869942320Z [err]      return ExtBot(
+2026-06-05T17:47:32.869945976Z [err]          local_mode=local_mode,
+2026-06-05T17:47:32.869948815Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:32.869949310Z [err]      main()
+2026-06-05T17:47:32.869951855Z [err]          token=self._token,
+2026-06-05T17:47:32.869953051Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:32.869955308Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:32.869959682Z [err]      super().__init__(
+2026-06-05T17:47:32.869961643Z [err]      ~~~~^^
+2026-06-05T17:47:32.869964757Z [err]      )
+2026-06-05T17:47:32.869967186Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:32.869968370Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:32.869970175Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:32.869974471Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:32.869977341Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:32.869979001Z [err]          token=token,
+2026-06-05T17:47:32.869983728Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:32.869988648Z [err]      ...<6 lines>...
+2026-06-05T17:47:32.870565489Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:32.870569411Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:34.138898997Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:34.138899122Z [err]      ^
+2026-06-05T17:47:34.138903697Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:34.138908178Z [err]      main()
+2026-06-05T17:47:34.138910060Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:34.138914361Z [err]      ~~~~^^
+2026-06-05T17:47:34.138916051Z [err]      return ExtBot(
+2026-06-05T17:47:34.138918873Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:34.138922974Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:34.138924835Z [err]          token=self._token,
+2026-06-05T17:47:34.138928630Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:34.138930936Z [err]      ...<9 lines>...
+2026-06-05T17:47:34.138935592Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:34.138938891Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:34.138940430Z [err]      )
+2026-06-05T17:47:34.138944607Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:34.138946637Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:34.138950043Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:34.138952531Z [err]      super().__init__(
+2026-06-05T17:47:34.138955793Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:34.138958981Z [err]          token=token,
+2026-06-05T17:47:34.138962105Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:34.138965267Z [err]      ...<6 lines>...
+2026-06-05T17:47:34.138968165Z [err]          local_mode=local_mode,
+2026-06-05T17:47:34.138971152Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:34.138973958Z [err]      )
+2026-06-05T17:47:34.140299196Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:34.140303015Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:35.457878133Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:35.460005925Z [err]      ^
+2026-06-05T17:47:35.460007208Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:35.460012137Z [err]      main()
+2026-06-05T17:47:35.460016931Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:35.460017494Z [err]      ~~~~^^
+2026-06-05T17:47:35.460022035Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:35.460025024Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:35.460028211Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:35.460031367Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:35.460034595Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:35.460037613Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:35.460040906Z [err]      return ExtBot(
+2026-06-05T17:47:35.460044527Z [err]          token=self._token,
+2026-06-05T17:47:35.460047877Z [err]      ...<9 lines>...
+2026-06-05T17:47:35.460050971Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:35.460054217Z [err]      )
+2026-06-05T17:47:35.460057229Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:35.460060539Z [err]      super().__init__(
+2026-06-05T17:47:35.460063538Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:35.460066760Z [err]          token=token,
+2026-06-05T17:47:35.460070394Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:35.460073742Z [err]      ...<6 lines>...
+2026-06-05T17:47:35.460076984Z [err]          local_mode=local_mode,
+2026-06-05T17:47:35.460079829Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:35.460082751Z [err]      )
+2026-06-05T17:47:35.461855838Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:35.461860172Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:36.861170772Z [err]      ~~~~^^
+2026-06-05T17:47:36.861177955Z [err]      )
+2026-06-05T17:47:36.861180154Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:36.861186191Z [err]      ^
+2026-06-05T17:47:36.861188985Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:36.861191606Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:36.861195704Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:36.861201222Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:36.861206661Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:36.861206848Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:36.861212468Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:36.861213580Z [err]      return ExtBot(
+2026-06-05T17:47:36.861219720Z [err]      ...<6 lines>...
+2026-06-05T17:47:36.861220105Z [err]          token=self._token,
+2026-06-05T17:47:36.861226734Z [err]          token=token,
+2026-06-05T17:47:36.861227968Z [err]      ...<9 lines>...
+2026-06-05T17:47:36.861230201Z [err]      )
+2026-06-05T17:47:36.861233221Z [err]          local_mode=local_mode,
+2026-06-05T17:47:36.861236861Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:36.861237471Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:36.861239930Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:36.861243389Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:36.861243434Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:36.861246389Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:36.861249854Z [err]      super().__init__(
+2026-06-05T17:47:36.861251920Z [err]      main()
+2026-06-05T17:47:36.862036772Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:36.862040089Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:47:38.219099980Z [err]      return ExtBot(
+2026-06-05T17:47:38.219100567Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:47:38.219101908Z [err]      ...<6 lines>...
+2026-06-05T17:47:38.219107283Z [err]          token=self._token,
+2026-06-05T17:47:38.219112138Z [err]          local_mode=local_mode,
+2026-06-05T17:47:38.219113597Z [err]      ...<9 lines>...
+2026-06-05T17:47:38.219119806Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:47:38.219120463Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:47:38.219125496Z [err]      )
+2026-06-05T17:47:38.219128071Z [err]      )
+2026-06-05T17:47:38.219130625Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:47:38.219136332Z [err]      super().__init__(
+2026-06-05T17:47:38.219139879Z [err]      ^
+2026-06-05T17:47:38.219141455Z [err]  Traceback (most recent call last):
+2026-06-05T17:47:38.219142767Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:47:38.219148081Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:47:38.219148167Z [err]          token=token,
+2026-06-05T17:47:38.219153803Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:47:38.219153940Z [err]      main()
+2026-06-05T17:47:38.219157820Z [err]      ~~~~^^
+2026-06-05T17:47:38.219161206Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:47:38.219164251Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:47:38.219168969Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:47:38.219172267Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:47:38.219175910Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:47:38.219180414Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:47:38.220821933Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:47:38.220824824Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:13.897297111Z [inf]  Starting Container
+2026-06-05T17:49:14.677074034Z [err]      ^
+2026-06-05T17:49:14.677080890Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:14.677088986Z [err]          local_mode=local_mode,
+2026-06-05T17:49:14.677093179Z [err]      return ExtBot(
+2026-06-05T17:49:14.677093419Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:14.677098362Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:14.677099963Z [err]      )
+2026-06-05T17:49:14.677106476Z [err]          token=self._token,
+2026-06-05T17:49:14.677108407Z [err]          token=token,
+2026-06-05T17:49:14.677115362Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:14.677115877Z [err]      ...<9 lines>...
+2026-06-05T17:49:14.677122720Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:14.677124018Z [err]      ...<6 lines>...
+2026-06-05T17:49:14.677128820Z [err]      )
+2026-06-05T17:49:14.677133855Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:14.677138898Z [err]      super().__init__(
+2026-06-05T17:49:14.677143677Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:14.677147382Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:14.677152835Z [err]      main()
+2026-06-05T17:49:14.677156485Z [err]      ~~~~^^
+2026-06-05T17:49:14.677160214Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:14.677164013Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:14.677167377Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:14.677171552Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:14.677176098Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:14.677179718Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:14.677510717Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:14.677514380Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:15.687693935Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:15.687694841Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:15.687702059Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:15.687702217Z [err]      )
+2026-06-05T17:49:15.687707671Z [err]      )
+2026-06-05T17:49:15.687709480Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:15.687709680Z [err]      ^
+2026-06-05T17:49:15.687717030Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:15.687717263Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:15.687717413Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:15.687724252Z [err]          token=self._token,
+2026-06-05T17:49:15.687726075Z [err]      super().__init__(
+2026-06-05T17:49:15.687726584Z [err]      return ExtBot(
+2026-06-05T17:49:15.687729825Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:15.687734335Z [err]      ...<9 lines>...
+2026-06-05T17:49:15.687735074Z [err]          token=token,
+2026-06-05T17:49:15.687739866Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:15.687742740Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:15.687747211Z [err]      ...<6 lines>...
+2026-06-05T17:49:15.687756173Z [err]          local_mode=local_mode,
+2026-06-05T17:49:15.687775840Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:15.687779983Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:15.687783706Z [err]      main()
+2026-06-05T17:49:15.687787600Z [err]      ~~~~^^
+2026-06-05T17:49:15.687791535Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:15.687795249Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:15.688525471Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:15.688529754Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:16.744926693Z [err]          token=self._token,
+2026-06-05T17:49:16.744935204Z [err]      ...<9 lines>...
+2026-06-05T17:49:16.744935622Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:16.744940345Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:16.744940470Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:16.744945916Z [err]      main()
+2026-06-05T17:49:16.744948128Z [err]      )
+2026-06-05T17:49:16.744950445Z [err]      ~~~~^^
+2026-06-05T17:49:16.744954111Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:16.744955934Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:16.744960383Z [err]      super().__init__(
+2026-06-05T17:49:16.744961457Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:16.744966310Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:16.744966486Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:16.744971285Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:16.744972831Z [err]          token=token,
+2026-06-05T17:49:16.744975654Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:16.744977635Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:16.744980406Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:16.744982813Z [err]      ...<6 lines>...
+2026-06-05T17:49:16.744985643Z [err]      return ExtBot(
+2026-06-05T17:49:16.744988343Z [err]          local_mode=local_mode,
+2026-06-05T17:49:16.744991354Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:16.744994249Z [err]      )
+2026-06-05T17:49:16.744997026Z [err]      ^
+2026-06-05T17:49:16.745000109Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:16.745935944Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:16.745942525Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:17.357034002Z [inf]  Stopping Container
+2026-06-05T17:49:18.058665232Z [err]      )
+2026-06-05T17:49:18.058673274Z [err]      ^
+2026-06-05T17:49:18.058678695Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:18.058678970Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:18.058695930Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:18.058700857Z [err]      main()
+2026-06-05T17:49:18.058705072Z [err]      ~~~~^^
+2026-06-05T17:49:18.058710114Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:18.058714364Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:18.058720464Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:18.058724410Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:18.058728367Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:18.058732676Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:18.058736402Z [err]      return ExtBot(
+2026-06-05T17:49:18.058740208Z [err]          token=self._token,
+2026-06-05T17:49:18.058744235Z [err]      ...<9 lines>...
+2026-06-05T17:49:18.058749496Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:18.058753657Z [err]      )
+2026-06-05T17:49:18.058757857Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:18.058761798Z [err]      super().__init__(
+2026-06-05T17:49:18.058765163Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:18.058768234Z [err]          token=token,
+2026-06-05T17:49:18.058771812Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:18.058775260Z [err]      ...<6 lines>...
+2026-06-05T17:49:18.058778662Z [err]          local_mode=local_mode,
+2026-06-05T17:49:18.058781992Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:18.059759117Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:18.059762125Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:19.402116287Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:19.402117560Z [err]      )
+2026-06-05T17:49:19.402122478Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:19.402124659Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:19.402128079Z [err]      main()
+2026-06-05T17:49:19.402130130Z [err]      super().__init__(
+2026-06-05T17:49:19.402132819Z [err]      ~~~~^^
+2026-06-05T17:49:19.402136643Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:19.402138869Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:19.402142670Z [err]          token=token,
+2026-06-05T17:49:19.402144575Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:19.402148368Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:19.402150624Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:19.402154280Z [err]      ...<6 lines>...
+2026-06-05T17:49:19.402156189Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:19.402160821Z [err]          local_mode=local_mode,
+2026-06-05T17:49:19.402163928Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:19.402165783Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:19.402169386Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:19.402171351Z [err]      )
+2026-06-05T17:49:19.402174326Z [err]      return ExtBot(
+2026-06-05T17:49:19.402177153Z [err]      ^
+2026-06-05T17:49:19.402180406Z [err]          token=self._token,
+2026-06-05T17:49:19.402183192Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:19.402185213Z [err]      ...<9 lines>...
+2026-06-05T17:49:19.402188407Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:19.403397925Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:19.403402953Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:20.733153145Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:20.733159991Z [err]      ...<6 lines>...
+2026-06-05T17:49:20.733163523Z [err]          local_mode=local_mode,
+2026-06-05T17:49:20.733167338Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:20.733172383Z [err]      )
+2026-06-05T17:49:20.733174150Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:20.733177780Z [err]      ^
+2026-06-05T17:49:20.733179576Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:20.733183346Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:20.733184840Z [err]      main()
+2026-06-05T17:49:20.733188155Z [err]      ~~~~^^
+2026-06-05T17:49:20.733191346Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:20.733194324Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:20.733197455Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:20.733200707Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:20.733203693Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:20.733206674Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:20.733209760Z [err]      return ExtBot(
+2026-06-05T17:49:20.733212930Z [err]          token=self._token,
+2026-06-05T17:49:20.733216388Z [err]      ...<9 lines>...
+2026-06-05T17:49:20.733219216Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:20.733222259Z [err]      )
+2026-06-05T17:49:20.733225456Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:20.733228478Z [err]      super().__init__(
+2026-06-05T17:49:20.733231357Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:20.733234260Z [err]          token=token,
+2026-06-05T17:49:20.734206226Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:20.734208818Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:22.028818728Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:22.028820526Z [err]      )
+2026-06-05T17:49:22.028823834Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:22.028828236Z [err]      ^
+2026-06-05T17:49:22.028830512Z [err]      main()
+2026-06-05T17:49:22.028833991Z [err]      ...<9 lines>...
+2026-06-05T17:49:22.028835424Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:22.028837204Z [err]      ~~~~^^
+2026-06-05T17:49:22.028842548Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:22.028843244Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:22.028847706Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:22.028849563Z [err]      )
+2026-06-05T17:49:22.028853364Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:22.028856755Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:22.028858335Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:22.028862817Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:22.028863689Z [err]      super().__init__(
+2026-06-05T17:49:22.028869714Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:22.028870434Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:22.028874539Z [err]      return ExtBot(
+2026-06-05T17:49:22.028876192Z [err]          token=token,
+2026-06-05T17:49:22.028880087Z [err]          token=self._token,
+2026-06-05T17:49:22.028881982Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:22.028885958Z [err]      ...<6 lines>...
+2026-06-05T17:49:22.028889294Z [err]          local_mode=local_mode,
+2026-06-05T17:49:22.028892651Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:22.030145143Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:22.030148368Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:23.367774000Z [err]      ...<9 lines>...
+2026-06-05T17:49:23.367781182Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:23.367785882Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:23.367787579Z [err]      )
+2026-06-05T17:49:23.367790993Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:23.367792831Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:23.367795470Z [err]      main()
+2026-06-05T17:49:23.367799460Z [err]      super().__init__(
+2026-06-05T17:49:23.367800616Z [err]      ~~~~^^
+2026-06-05T17:49:23.367805939Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:23.367805982Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:23.367810755Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:23.367811309Z [err]          token=token,
+2026-06-05T17:49:23.367814959Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:23.367816598Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:23.367819794Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:23.367821669Z [err]      ...<6 lines>...
+2026-06-05T17:49:23.367824249Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:23.367827447Z [err]          local_mode=local_mode,
+2026-06-05T17:49:23.367829414Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:23.367833133Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:23.367834881Z [err]      return ExtBot(
+2026-06-05T17:49:23.367839702Z [err]      )
+2026-06-05T17:49:23.367839839Z [err]          token=self._token,
+2026-06-05T17:49:23.367843981Z [err]      ^
+2026-06-05T17:49:23.367847556Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:23.369160685Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:23.369164102Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:24.739969750Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:24.739978306Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:24.739982312Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:24.739985826Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:24.739990469Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:24.739994524Z [err]      return ExtBot(
+2026-06-05T17:49:24.739998075Z [err]          token=self._token,
+2026-06-05T17:49:24.740002390Z [err]      ...<9 lines>...
+2026-06-05T17:49:24.740005809Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:24.740009732Z [err]      )
+2026-06-05T17:49:24.740013173Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:24.740016644Z [err]      super().__init__(
+2026-06-05T17:49:24.740019936Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:24.740023797Z [err]          token=token,
+2026-06-05T17:49:24.740028077Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:24.740031997Z [err]      ...<6 lines>...
+2026-06-05T17:49:24.740036139Z [err]          local_mode=local_mode,
+2026-06-05T17:49:24.740039639Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:24.740042640Z [err]      )
+2026-06-05T17:49:24.740045977Z [err]      ^
+2026-06-05T17:49:24.740049351Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:24.740097277Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:24.740100265Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:24.740103264Z [err]      main()
+2026-06-05T17:49:24.740106695Z [err]      ~~~~^^
+2026-06-05T17:49:24.740109694Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:24.741119634Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:24.741122938Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:25.970793875Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:25.970800895Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:25.970801150Z [err]      )
+2026-06-05T17:49:25.970805648Z [err]      ^
+2026-06-05T17:49:25.970807890Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:25.970810906Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:25.970813103Z [err]      main()
+2026-06-05T17:49:25.970816442Z [err]      ~~~~^^
+2026-06-05T17:49:25.970819326Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:25.970822159Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:25.970824776Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:25.970827489Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:25.970830168Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:25.970833356Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:25.970836049Z [err]      return ExtBot(
+2026-06-05T17:49:25.970839996Z [err]          token=self._token,
+2026-06-05T17:49:25.970842731Z [err]      ...<9 lines>...
+2026-06-05T17:49:25.970845961Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:25.970848711Z [err]      )
+2026-06-05T17:49:25.970852076Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:25.970854682Z [err]      super().__init__(
+2026-06-05T17:49:25.970857327Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:25.970859864Z [err]          token=token,
+2026-06-05T17:49:25.970862571Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:25.970865104Z [err]      ...<6 lines>...
+2026-06-05T17:49:25.970868348Z [err]          local_mode=local_mode,
+2026-06-05T17:49:25.971599442Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:25.971602661Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
+2026-06-05T17:49:27.281806103Z [err]  Traceback (most recent call last):
+2026-06-05T17:49:27.281813982Z [err]      ^
+2026-06-05T17:49:27.281815561Z [err]    File "/app/bot.py", line 99, in <module>
+2026-06-05T17:49:27.281820002Z [err]      ...<6 lines>...
+2026-06-05T17:49:27.281823036Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/_bot.py", line 248, in __init__
+2026-06-05T17:49:27.281823377Z [err]      main()
+2026-06-05T17:49:27.281827630Z [err]                 ~~~~~~~~~~~~~~~~~~~^^
+2026-06-05T17:49:27.281830547Z [err]          local_mode=local_mode,
+2026-06-05T17:49:27.281831266Z [err]      ~~~~^^
+2026-06-05T17:49:27.281836255Z [err]          ^^^^^^^^^^^^^^^^^^^^^^
+2026-06-05T17:49:27.281838151Z [err]    File "/app/bot.py", line 90, in main
+2026-06-05T17:49:27.281841928Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 265, in _build_ext_bot
+2026-06-05T17:49:27.281842597Z [err]      )
+2026-06-05T17:49:27.281842831Z [err]      )
+2026-06-05T17:49:27.281845384Z [err]      app = Application.builder().token(BOT_TOKEN).build()
+2026-06-05T17:49:27.281850989Z [err]      return ExtBot(
+2026-06-05T17:49:27.281852658Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_applicationbuilder.py", line 303, in build
+2026-06-05T17:49:27.281854324Z [err]    File "/app/.venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 217, in __init__
+2026-06-05T17:49:27.281859270Z [err]      bot: Bot = self._build_ext_bot()  # build a bot
+2026-06-05T17:49:27.281860589Z [err]          token=self._token,
+2026-06-05T17:49:27.281863147Z [err]      super().__init__(
+2026-06-05T17:49:27.281869306Z [err]      ...<9 lines>...
+2026-06-05T17:49:27.281869339Z [err]      ~~~~~~~~~~~~~~~~^
+2026-06-05T17:49:27.281875759Z [err]          token=token,
+2026-06-05T17:49:27.281876803Z [err]          local_mode=DefaultValue.get_value(self._local_mode),
+2026-06-05T17:49:27.281880337Z [err]          ^^^^^^^^^^^^
+2026-06-05T17:49:27.283261630Z [err]      raise InvalidToken("You must pass the token you received from https://t.me/Botfather!")
+2026-06-05T17:49:27.283265215Z [err]  telegram.error.InvalidToken: You must pass the token you received from https://t.me/Botfather!
